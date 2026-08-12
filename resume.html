@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="resume-container">
+
+        <h1>AI Resume Analyzer</h1>
+
+        <p>
+            Upload your resume and let the AI Resume Coach analyze it.
+        </p>
+
+        <form id="resumeForm">
+
+            <label for="resume">
+                Upload Resume (PDF)
+            </label>
+
+            <input
+                type="file"
+                id="resume"
+                accept=".pdf"
+                required
+            >
+
+            <label for="jobRole">
+                Target Job Role
+            </label>
+
+            <input
+                type="text"
+                id="jobRole"
+                placeholder="Example: Data Analyst"
+                required
+            >
+
+            <button type="submit">
+                Analyze Resume
+            </button>
+
+        </form>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="resume.js"></script>
+
+</body>
+</html>

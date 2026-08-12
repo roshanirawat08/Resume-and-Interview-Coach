@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Interview Coach</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                AI Resume Coach
+            </div>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume Analyzer</a>
+                <a href="interview.html">Interview Coach</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <div class="resume-container">
+
+            <div class="analysis-header">
+
+                <h1>🎤 AI Interview Coach</h1>
+
+                <p>
+                    Practice interview questions and improve
+                    your answers with personalized feedback.
+                </p>
+
+            </div>
+
+
+            <!-- ROLE FORM -->
+
+            <form id="interviewForm">
+
+                <label for="interviewRole">
+                    🎯 Target Job Role
+                </label>
+
+                <input
+                    type="text"
+                    id="interviewRole"
+                    placeholder="Example: Python Developer"
+                    required
+                >
+
+                <button type="submit">
+                    Start Interview
+                </button>
+
+            </form>
+
+
+            <!-- QUESTION AREA -->
+
+            <div id="questionArea"></div>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 AI Resume & Interview Coach
+        </p>
+
+    </footer>
+
+
+    <script src="interview.js"></script>
+
+</body>
+
+</html>
